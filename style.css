@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #abfafa;
+}
+
+.human-head {
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  margin: auto;
+  width: 200px;
+  height: 240px;
+  background: #e0ac69;
+  border-radius: 55% / 55%;
+  border: 2px solid #000;
+}
+
+.eye {
+  position: absolute;
+  z-index: 1;
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 50%;
+  border: 2px solid #000;
+}
+
+.human-left-eye {
+  top: 70px;
+  left: 40px;
+}
+
+.human-right-eye {
+  top: 70px;
+  right: 40px;
+}
+
+/* PUPILS */
+.eye::after {
+  content: "";
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: #000000;
+  border-radius: 49%;
+  top: 15px;
+  left: 15px;
+}
+
+.nose {
+  position: absolute;
+  width: 15px;
+  height: 12px;
+  background: #a86d45;
+  border-radius: 50%;
+  top: 120px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.mouth {
+  position: absolute;
+  width: 40px;
+  height: 20px;
+  border-bottom: 3px solid #000000;
+  border-radius: 0 0 15.9px 15.9px;
+  top: 140px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.ear {
+  position: absolute;
+  width: 30px;
+  height: 50px;
+  background: #e0ac69;
+  border: 2px solid #e0ac69;
+  border-radius: 45%;
+  top: 90px;
+  z-index: 1;
+}
+
+.left-ear {
+  left: -12px;
+  border-right: none;
+}
+
+.right-ear {
+  right: -12px;
+  border-left: none;
+}
+
+/* INNER EAR DETAIL */
+.ear::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 25px;
+  background: #a86d45;
+  border-radius: 50%;
+  top: 10px;
+  left: 8px;
+}
